@@ -1,0 +1,57 @@
+{
+  "adjustment_method": "Yahoo Finance via yfinance auto_adjust=True; adjusted Close",
+  "base_cost_bps_per_side": 5.0,
+  "baseline_metrics_path": "results/baselines/standard_metrics_dev_v3.csv",
+  "class_d_limitation": "Four EFA/EEM observations were not independently corroborated and remain documented as Class D.",
+  "class_d_observations": [
+    {
+      "date": "2008-10-13",
+      "symbol": "EEM"
+    },
+    {
+      "date": "2008-10-15",
+      "symbol": "EEM"
+    },
+    {
+      "date": "2008-10-28",
+      "symbol": "EEM"
+    },
+    {
+      "date": "2008-10-13",
+      "symbol": "EFA"
+    }
+  ],
+  "class_d_sensitivity_path": "results/baselines/class_d_exclusion_sensitivity_dev_v3.csv",
+  "common_coverage_start": "2007-05-30",
+  "common_sessions": 3424,
+  "common_universe": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "EFA",
+    "EEM",
+    "TLT",
+    "IEF",
+    "GLD",
+    "DBC",
+    "BIL"
+  ],
+  "configuration_sha256": {
+    "config/research_settings.yaml": "530248c0a7371c2af03e7f018557ce921c82e269c5454e5502236355b49d851a",
+    "config/universe.yaml": "7750a3628eee498c089d17530741cbbd3462488920eb91593f8d50ce42184264",
+    "experiments/preregistration/preregistration.md": "eaaa5429b994d57a79f5654dbe490531dbe5e7fb8ae4c4d7cc18011327568d4c",
+    "experiments/preregistration/trial_registry.csv": "126f1965cf77fbb9277fc6d6fd3532a7c17c158867fa8416d765854996370809"
+  },
+  "correlation_matrix_path": "results/baselines/universe_correlations_dev_v3.csv",
+  "dataset_path": "data/processed/dev_v3.parquet",
+  "dataset_sha256": "2136781cc21c4329f6f8ede7aa5e0432596925df148ac67232bbd9616c1e6221",
+  "dataset_version": "dev_v3",
+  "development_end": "2020-12-31",
+  "evaluation_sessions": 3171,
+  "evaluation_start_after_12_month_lookback": "2008-05-30",
+  "frozen_at": "2026-11-01T03:12:25.220218+00:00",
+  "missing_common_prices": 0,
+  "provenance_sha256": "2136781cc21c4329f6f8ede7aa5e0432596925df148ac67232bbd9616c1e6221",
+  "rolling_correlations_path": "results/baselines/rolling_36m_correlations_dev_v3.csv",
+  "source_commit_before_baselines": "c15e30f124afdd4e050deaea7e4c78719ff6a7ae"
+}

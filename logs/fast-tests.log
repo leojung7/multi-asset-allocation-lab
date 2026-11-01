@@ -16,6 +16,6 @@ test_metrics_reject_misaligned_series (tests.test_standard_metrics.StandardMetri
 test_metrics_use_aligned_returns_weights_turnover_and_costs (tests.test_standard_metrics.StandardMetricsTests.test_metrics_use_aligned_returns_weights_turnover_and_costs) ... ok
 
 ----------------------------------------------------------------------
-Ran 16 tests in 1.239s
+Ran 16 tests in 1.195s
 
 OK

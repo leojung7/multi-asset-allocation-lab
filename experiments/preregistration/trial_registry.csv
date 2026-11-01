@@ -19,3 +19,4 @@ W04-COMP-K2-M,robustness,composite,3+6+9+12,2,monthly,5,planned
 W04-COMP-K2-Q,robustness,composite,3+6+9+12,2,quarterly,5,planned
 W04-COMP-K3-M,robustness,composite,3+6+9+12,3,monthly,5,planned
 W04-COMP-K3-Q,robustness,composite,3+6+9+12,3,quarterly,5,planned
+P2-BASELINE-CLASS-D-EXCLUSION-SENSITIVITY,descriptive_non_candidate,baseline_metrics_excluding_class_d_return_dates,,,monthly_and_quarterly,5,registered

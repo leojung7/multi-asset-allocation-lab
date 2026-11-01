@@ -49,3 +49,11 @@
 - Executed and verified: confirmed the configured `dev_v3` dataset, common-coverage lookback, fixed universe, base cost, and four owner-accepted Class D return pairs. No post-DEV_END observations were used.
 - Executed and verified: added reusable `src/framework/standard_metrics.py` and study-specific baseline and correlation calculations under `src/studies/w04/`. Added focused tests for metric validation and strategy target write-back; all 16 fast tests passed and the integrity audit passed.
 - Not yet executed: Phase 2 performance baselines, Class D sensitivity, correlation outputs, and development freeze. They will be run only after this source state is committed so the freeze records the exact source commit.
+
+## 2026-11-01 — Phase 2 baselines
+
+- Executed and verified: committed baseline source as `c15e30f124afdd4e050deaea7e4c78719ff6a7ae`, then ran five baselines on monthly and quarterly calendars with the configured 5 bps-per-side cost. The common evaluation is 2008-05-30 through 2020-12-31 (3,171 sessions); no Phase 3 or holdout work was started.
+- Executed and verified: froze `dev_v3` with SHA-256 `2136781cc21c4329f6f8ede7aa5e0432596925df148ac67232bbd9616c1e6221`; common coverage begins 2007-05-30 and the full 12-month lookback ends at the 2008-05-30 evaluation start. Freeze metadata records source commit, configuration hashes, universe, dates, and the Class D limitation.
+- Executed and verified: wrote 10 standard-metrics rows, 10 optional sensitivity rows, the 10x10 return-correlation matrix, and 108,720 rolling 36-month correlation observations. The descriptive sensitivity excludes whole portfolio return sessions on three dates containing four Class D return pairs; this conservative deletion does not isolate asset-level attribution.
+- Executed and verified: fast suite ran 16 tests with 0 failures; integrity audit passed after outputs were generated. Manifest SHA-256 matched Appendix A; `config/allowed_hosts.yaml` is unchanged from G0; `dev_v3` contains 37,385 rows and zero observations after 2020-12-31.
+- Limitations carried forward: four EFA/EEM observations remain Class D; data are single-source and independent comparison remains a G2 precondition; universe is hindsight-selected, inception dates differ, and the optional ALRM export is absent. Stop at Phase 2.
