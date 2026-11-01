@@ -23,6 +23,6 @@ test_candidate_selection_uses_training_only_and_stable_ties (tests.test_walk_for
 test_folds_keep_embargo_and_test_windows_out_of_training (tests.test_walk_forward.WalkForwardTests.test_folds_keep_embargo_and_test_windows_out_of_training) ... ok
 
 ----------------------------------------------------------------------
-Ran 23 tests in 1.514s
+Ran 23 tests in 1.587s
 
 OK
