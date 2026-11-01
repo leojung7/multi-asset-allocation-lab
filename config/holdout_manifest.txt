@@ -1,0 +1,9 @@
+project=multi-asset-allocation-lab
+holdout_start=2021-01-01
+holdout_end=2025-12-31
+holdout_calendar=NYSE_TRADING_SESSIONS
+holdout_inclusive=true
+holdout_policy=DO_NOT_INGEST_OR_INSPECT_DURING_DEVELOPMENT
+training_end=2020-12-31
+forward_shadow_start=2026-11-02
+forward_shadow_policy=PROSPECTIVE_OBSERVATION_ONLY

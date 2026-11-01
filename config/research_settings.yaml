@@ -1,0 +1,7 @@
+development_start: 2007-01-01
+development_end: 2020-12-31
+base_cost_bps_per_side: 5
+sensitivity_cost_bps_per_side: [2, 5, 10, 20]
+decision_execution: next_session_close
+return_accrual: from_execution_close
+cash_proxy: BIL
