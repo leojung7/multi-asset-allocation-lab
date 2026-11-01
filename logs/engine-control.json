@@ -1,0 +1,9 @@
+{
+  "artificial_edge_minimum": 0.003,
+  "declared_edge_limit": 0.001,
+  "declared_execution_mean_return": 1.5962591065269605e-05,
+  "deliberately_peeking_same_close_mean_return": 0.003971476393390082,
+  "fixture_seed": 20261101,
+  "observations": 3000,
+  "passed": true
+}

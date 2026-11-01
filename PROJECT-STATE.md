@@ -1,6 +1,6 @@
-Phase: 1 in progress; STOP_AFTER_PHASE: 2
-Last task: Record A3 and move date-boundary enforcement, registry, and integrity-audit implementations into parameterized src/framework modules.
-Next task: Complete Phase 1 feasibility, then Phase 2 baselines; stop after Phase 2.
-Open blockers: Optional ALRM V3 source export is absent. Yahoo Finance coverage and permitted-use terms require verification before data use. G0/G1 remain unverified pending Phase 1 engine tests A-E and accounting audit.
-Last commit: ba5d0751e4a02a043fd5f9ac200c5fa88938d43f (A3 changes pending commit)
-Test status: Executed and verified; 3 tests passed, 0 failed; parameterized integrity audit passed; 28-line study template meets 60-line limit.
+Phase: 1 stopped at G1; G1 pre-approval not met; STOP_AFTER_PHASE: 2
+Last task: Complete Phase 1 engine, accounting, W06, data-quality, and measurement-design checks.
+Next task: Resolve the Class V data-quality flags and Yahoo data-use terms before Phase 2 performance baselines; do not repeat Phase 0.
+Open blockers: 1,702 v3 flags remain pending, including 1,459 BIL unchanged closes (18-session maximum run) and four >15% EFA/EEM moves; Yahoo data-use terms remain unreviewed. Optional ALRM V3 export is absent.
+Last commit: f5b76e81ad76eedc368a2ee8dca01e07cff1ba04 (Phase 1 changes pending commit)
+Test status: Executed and verified; 12 passed, 0 failed; integrity audit passed. Tests A-E and the 10-asset real-basket accounting comparison passed within 1e-6.

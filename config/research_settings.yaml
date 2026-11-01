@@ -3,6 +3,10 @@ development_end: 2020-12-31
 warmup_start: 2006-01-01
 primary_provider: Yahoo Finance via yfinance
 auto_adjust: true
+nyse_calendar: XNYS
+maximum_daily_move_flag: 0.15
+dataset_version: dev_v3
+accounting_tolerance: 0.000001
 base_cost_bps_per_side: 5
 sensitivity_cost_bps_per_side: [2, 5, 10, 20]
 decision_execution: next_session_close

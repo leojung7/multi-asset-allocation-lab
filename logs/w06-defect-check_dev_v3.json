@@ -1,0 +1,17 @@
+{
+  "comparison_end": "2020-12-31",
+  "comparison_start": "2007-01-03",
+  "corrected_risk_on_sessions": 2760,
+  "corrected_risk_on_share": 0.7829787234042553,
+  "dataset_version": "dev_v3",
+  "different_signal_sessions": 2661,
+  "different_signal_share": 0.7548936170212766,
+  "original_risk_on_sessions": 99,
+  "original_risk_on_share": 0.028085106382978724,
+  "performance_comparison": "not performed; this is a source-defect feasibility check",
+  "reference_sha256": "4ebdc5fd04002c088239b384b44c37795613911ad8f632c16512c99dd997b281",
+  "sessions": 3525,
+  "signal_definition_corrected": "adjusted SPY Close > 200-session SMA of adjusted SPY Close",
+  "signal_definition_original": "adjusted SPY Close > 200-session SMA of unadjusted SPY Close",
+  "status": "executed"
+}

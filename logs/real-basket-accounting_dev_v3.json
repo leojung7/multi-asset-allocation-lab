@@ -1,0 +1,19 @@
+{
+  "assets": 10,
+  "cost_bps_per_side": 5.0,
+  "dataset_sha256": "2136781cc21c4329f6f8ede7aa5e0432596925df148ac67232bbd9616c1e6221",
+  "dataset_version": "dev_v3",
+  "end_date": "2020-12-31",
+  "maximum_absolute_errors": {
+    "costs": 1.5924219408380846e-19,
+    "cumulative_return": 8.881784197001252e-16,
+    "daily_returns": 1.1449174941446927e-16,
+    "executed_weights": 1.3877787807814457e-16,
+    "target_weights": 0.0,
+    "turnover": 3.191891195797325e-16
+  },
+  "sessions": 3424,
+  "start_date": "2007-05-30",
+  "status": "passed",
+  "tolerance": 1e-06
+}

@@ -16,3 +16,14 @@
 - Executed and verified: No MUSE data, ideas, code, or systems were accessed; any future hand-off remains manual and owner-written.
 - Correction: The Phase 0 stop note above records the state before this owner amendment. `STOP_AFTER_PHASE` is now 2; Phase 1 is authorized and underway. Phase 0 will not be repeated.
 - Executed and verified: framework scan found no W04/W06/W17 symbols, universe tickers, cash proxy, study date, manifest digest, cost, or grid constants under `src/framework/`. Fast suite: 3 passed, 0 failed; integrity audit passed. `docs/STUDY_TEMPLATE.md` is 28 lines.
+
+## 2026-10-31 — Phase 1 feasibility
+
+- Executed and verified: produced immutable `dev_v3` from the previously persisted, development-bounded raw files; 37,385 rows across 10 instruments, ending 2020-12-31, with zero missing XNYS sessions. No post-DEV_END row was persisted or logged. The dependency versions match `logs/dependency_versions.csv`.
+- Executed and verified: an IEEE-754 two-ULP comparison guard removed 34 representation-only OHLC flags; no OHLC violations remain in v3. This Class I numeric comparison change does not alter the 15% daily-move flag or any study parameter.
+- Executed and verified: v3 has 1,702 pending quality flags: 1,698 unchanged closes and four >15% moves (EFA/EEM on 2008-10-13, EEM on 2008-10-15 and 2008-10-28). Every row remains present. BIL accounts for 1,459 unchanged closes, with a longest unchanged run of 18 sessions. No disposition was assigned.
+- Executed and verified: engine tests A-E passed; fast suite ran 12 tests with 0 failures and the integrity audit passed. Independent accounting on a 10-asset real-price basket covered 3,424 sessions and matched returns, weights, turnover, costs, and cumulative return within 8.88e-16 (required tolerance 1e-6).
+- Executed and verified: the development-only W06 defect check compared the source-indicated adjusted-close/unadjusted-SMA signal with the adjusted-series correction over 3,525 sessions. Signals differed on 2,661 sessions; risk-on shares were 2.8% and 78.3%, respectively. No strategy performance comparison was run.
+- Executed and verified: wrote `docs/MEASUREMENT_SHADOW_DESIGN.md`; it is design-only and does not enable a scheduler, live provider, or forward shadow. The optional ALRM source export remains absent. No MUSE material was accessed.
+- Blocked at G1: unresolved Class V data-quality flags and unreviewed Yahoo data-use terms prevent A1 pre-approval. Phase 2 performance baselines, dataset research freeze, and strategy results were not run. `STOP_AFTER_PHASE` remains 2; no holdout or forward data was accessed.
+- Correction: `dev_v2` was generated during dependency restoration and its version check failed. It is retained for traceability, not used for the final evidence; `dev_v3` was regenerated under the recorded dependency versions, and all final Phase 1 evidence references v3.

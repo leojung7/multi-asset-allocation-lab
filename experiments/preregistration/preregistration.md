@@ -1,8 +1,8 @@
 # Preregistration — multi-asset-allocation-lab
 
-Status: frozen protocol, planned execution; no market data or strategy results have been
-inspected. Governing authority: `docs/SPEC.md` sections 1–13 and `docs/AMENDMENTS.md` A1–A2.
-This record does not authorize holdout or forward-shadow access.
+Status: frozen protocol; Phase 1 feasibility is recorded separately, and no strategy
+performance results have been computed. Governing authority: `docs/SPEC.md` sections 1–13 and
+`docs/AMENDMENTS.md` A1–A3. This record does not authorize holdout or forward-shadow access.
 
 ## Scope and data
 
