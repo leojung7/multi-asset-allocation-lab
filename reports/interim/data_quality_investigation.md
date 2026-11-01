@@ -65,6 +65,10 @@ event windows (three sessions before through three after each flagged date), wit
 adjusted close, volume, action fields, and same-day adjusted returns for the other universe
 ETFs. It is git-ignored and must not be shared or published.
 
+Owner decision: **Unresolved but retained market observations**. Four EFA/EEM observations were
+not independently corroborated and remain documented as Class D. The owner accepts them in the
+dataset without changing their classifications or deleting any observations.
+
 ## Yahoo terms and recommendation
 
 Phase 0's yfinance note says it is unaffiliated, points users to Yahoo's terms, and describes
@@ -73,8 +77,6 @@ non-commercial research. Raw Yahoo data must never be committed, redistributed, 
 shared repository, or published; all applicable Yahoo terms remain in force. Licensing is no
 longer a blocker under these limits.
 
-Recommendation: **remain blocked before Phase 2**. The four Class D events affect risky-asset
-returns and have no recorded exclusion or independent corroboration. Do not compute baselines
-until an independent allowed source is available or the owner approves a documented
-conservative return-pair remediation. No raw or adjusted price rows are included in this
-committed report.
+Recommendation after owner decision: **proceed with caveats**. Retain the four Class D
+observations and disclose them in all Phase 2 baseline reports. No raw or adjusted price rows
+are included in this committed report.

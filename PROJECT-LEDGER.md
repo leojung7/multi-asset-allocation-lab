@@ -37,3 +37,15 @@
 - Executed and verified: recorded owner approval for private, non-commercial Yahoo research and the prohibitions on committing, sharing, redistributing, or publishing raw data. Applicable Yahoo terms remain in force; the licensing blocker is resolved under these restrictions.
 - Executed and verified: investigation report is 80 lines; fast suite ran 13 tests with 0 failures and integrity audit passed. No Phase 2 baselines or post-DEV_END data were accessed.
 - Blocked by Class D: four extreme risky-asset return observations remain uncorroborated and unremediated. Recommendation: remain blocked before Phase 2 until an independent allowed source is available or the owner approves a documented conservative return-pair remediation.
+
+## 2026-10-31 — Owner decision on Class D observations
+
+- Executed and verified: owner accepted the four EFA/EEM events as "Unresolved but retained market observations." Preserved all Class D classifications and data-quality investigation artifacts; appended owner-decision dispositions without replacing the earlier classification rows.
+- Executed and verified: added the required limitation verbatim to the investigation report: "Four EFA/EEM observations were not independently corroborated and remain documented as Class D."
+- Executed and verified: appended the resolved-by-owner-decision entry in `BLOCKERS.md`; Phase 2 is authorized with the four retained Class D events as an explicit caveat. No data, cost, gate, threshold, holdout rule, or preregistered statistic was changed.
+
+## 2026-10-31 — Phase 2 baseline preparation
+
+- Executed and verified: confirmed the configured `dev_v3` dataset, common-coverage lookback, fixed universe, base cost, and four owner-accepted Class D return pairs. No post-DEV_END observations were used.
+- Executed and verified: added reusable `src/framework/standard_metrics.py` and study-specific baseline and correlation calculations under `src/studies/w04/`. Added focused tests for metric validation and strategy target write-back; all 16 fast tests passed and the integrity audit passed.
+- Not yet executed: Phase 2 performance baselines, Class D sensitivity, correlation outputs, and development freeze. They will be run only after this source state is committed so the freeze records the exact source commit.
