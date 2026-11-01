@@ -83,3 +83,10 @@
 - Executed and verified: fast suite ran 23 tests with 0 failures; integrity audit passed. The selected full-development configuration is `W04-N3-K3-M`, ranked first by net Sharpe. All 14 gate checks failed; recommendation is **stop**, not continue to Phase 4. Only 3/16 primary configurations beat equal weight; the candidate's Deflated Sharpe confidence is 69.6%.
 - Limitations: four EFA/EEM observations remain documented Class D; the data are single-source, independent comparison remains a G2 precondition, the universe is hindsight-selected, ETF inception dates differ, and the optional ALRM export is absent.
 - Executed and verified: committed the result package, manifest, and completion record as `c104407f7a02b50d4ddf30a1664257e53f91b1c4`; Phase 3 is complete and no Phase 4 work is authorized or recommended.
+
+## 2026-10-31 — W04 study closure
+
+- Executed and verified: archived the final W04 ranking, gate outcome, limitations, and `W04_REJECTED_FOR_ADVANCEMENT` status in `docs/W04_FINAL_OUTCOME.md`. No candidate advanced; no Phase 4 freeze or holdout execution is authorized. This is a study outcome, not a judgment on momentum investing generally.
+- Executed and verified: reviewed `src/framework/`; no W04/W06/W17-specific logic or constants were found. Documented reusable modules and purposes in `docs/FRAMEWORK_OVERVIEW.md`; no framework behavior changed.
+- Executed and verified: refreshed `docs/STUDY_TEMPLATE.md` with required preregistration fields, explicit no-MUSE/no-automatic-ALRM terms, and the requirement for a new owner-approved preregistration for every study.
+- Future studies must preserve the reusable framework and be independently preregistered and owner-approved. No research computations, holdout access, or W04 reruns were performed during closure.

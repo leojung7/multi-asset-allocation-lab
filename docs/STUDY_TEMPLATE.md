@@ -1,28 +1,36 @@
 # New Study Preregistration Template
 
-Before any result or data call, record the study hypothesis, objective, and acceptable
-negative or inconclusive outcomes.
+Complete and approve this record before any study data call, result generation,
+or computation that could affect a study decision. Every study requires a new
+owner-approved preregistration.
 
-## Required preregistration
+## Study identification
 
-- Study name, owner, version, date, and source-control revision.
-- Hypothesis and falsifiable primary question.
-- Universe, instrument identifiers, cash proxy, eligibility, and coverage/lookback rules.
-- Primary and secondary comparators, calendars, and identical-data requirements.
-- Candidate strategies and the complete parameter grid, tie rules, and trial budget.
-- Execution timing, return convention, rebalance schedule, and missing-data policy.
-- All-in base costs and sensitivity levels, with cost application rules.
-- Training, validation, development, holdout dates, and access/permission controls.
-- Selection procedure, embargo, walk-forward folds, and frozen-candidate rule.
-- Primary statistics, multiple-testing correction, bootstrap settings, and seed.
-- Robustness checks, reporting metrics, thresholds, and outcome-label mapping.
-- Data source, adjustment semantics, licensing, provenance, and allowed network hosts.
+- Study name, owner, version, date, source revision:
+- Falsifiable hypothesis and primary question:
+- Expected negative or inconclusive outcomes:
 
-## Reusable framework modules
+## Frozen design
 
-Use configured modules from `src/framework/`: `date_policy`, `registry`, `integrity`,
-`verification`, `accounting`, `walk_forward`, `deflated_sharpe`, `bootstrap`, and
-`standard_metrics` (as implemented for the project). Keep study-specific rules and settings in the study package and config;
-do not place study constants or logic in the framework. Add focused tests and run the
-framework integrity audit before each commit. No MUSE connection is allowed; any hand-off
-must be a manual, owner-written preregistration.
+- Universe, identifiers, cash proxy, eligibility, coverage and lookback:
+- Primary and secondary comparators, calendars, and identical-data rules:
+- Strategies and complete candidate grid, tie rules, trial budget:
+- Execution timing, return convention, rebalance schedule, missing-data policy:
+- Base costs, cost sensitivities, and application rules:
+- Thresholds, gates, and decision rules for advancement, rejection, or inconclusive:
+- Development, validation, and holdout dates; access controls:
+- Statistics, multiple-testing correction, bootstrap settings, seeds:
+- Walk-forward design, robustness checks, and candidate selection:
+- Data sources, adjustment semantics, licensing, provenance, allowed hosts:
+
+## Framework reuse and governance
+
+- Framework modules to reuse: DEV_END/date policy, registry, integrity audit,
+  accounting validation, walk-forward, bootstrap, Deflated Sharpe, standard
+  metrics, leakage protections, dataset hashing, and other applicable helpers.
+- Record study-specific modules and configuration separately; do not put study
+  constants or strategy logic in `src/framework/`.
+- No MUSE integration: MUSE ideas are never read by this repository.
+- No automatic ALRM integration; any hand-off must be manual and owner-written.
+- A new owner-approved preregistration is required for every study.
+- Define permitted reports, reproducibility artifacts, and stop conditions:
