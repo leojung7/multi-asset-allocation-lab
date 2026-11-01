@@ -13,6 +13,6 @@ test_d_properly_lagged_feature_passes_timestamp_check (tests.test_engine.EngineV
 test_e_engine_execution_lag_removes_peeking_edge (tests.test_engine.EngineVerificationTests.test_e_engine_execution_lag_removes_peeking_edge) ... ok
 
 ----------------------------------------------------------------------
-Ran 13 tests in 1.148s
+Ran 13 tests in 1.116s
 
 OK
