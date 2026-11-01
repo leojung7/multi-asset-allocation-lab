@@ -1,11 +1,9 @@
 SETTINGS (owner-editable)
 STOP_AFTER_PHASE: 0
 Raising this number is the owner's written approval of all gates passed so far.
-PRIMARY_PROVIDER: Stooq first. In Phase 0, without downloading market data, verify that
-automated access works and prices are dividend-adjusted. If unverified after at most 3
-attempts, switch once to Yahoo Finance via yfinance (auto_adjust) and record its licensing
-note in the provider memo. Add every host used to config/allowed_hosts.yaml. No third
-provider; log a Class V blocker instead.
+PRIMARY_PROVIDER: Yahoo Finance via yfinance (auto_adjust). Stooq was unverified after 3
+Phase 0 checks; see docs/PROVIDER_ASSESSMENT.md. Add every host used to
+config/allowed_hosts.yaml. No third provider; log a Class V blocker instead.
 CASH_PROXY: BIL
 
 AUTHORITY: docs/SPEC.md > docs/AMENDMENTS.md > this file.

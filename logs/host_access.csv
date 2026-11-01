@@ -1,0 +1,4 @@
+date,host,purpose,method,requests_count,market_data_returned,result
+2026-10-31,github.com,Inspect allowed repository paths and source metadata,GET,8,false,Static repository/source pages; no API calls
+2026-10-31,raw.githubusercontent.com,Inspect pinned strategy and yfinance source,GET,9,false,Code/docs only; no market data
+2026-10-31,stooq.com,Verify automated access and adjustment documentation,GET/HEAD,3,false,All checks blocked by browser challenge or HTML response

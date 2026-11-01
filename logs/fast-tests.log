@@ -1,0 +1,8 @@
+test_future_request_is_rejected_before_provider_call (tests.test_dev_end.DevelopmentDatePolicyTests.test_future_request_is_rejected_before_provider_call) ... ok
+test_future_rows_are_filtered_before_persistence_and_logging (tests.test_dev_end.DevelopmentDatePolicyTests.test_future_rows_are_filtered_before_persistence_and_logging) ... ok
+test_provider_rows_outside_requested_development_range_fail_closed (tests.test_dev_end.DevelopmentDatePolicyTests.test_provider_rows_outside_requested_development_range_fail_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

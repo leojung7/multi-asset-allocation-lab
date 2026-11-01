@@ -1,5 +1,10 @@
 hosts:
   - github.com
+  - raw.githubusercontent.com
   - pypi.org
   - files.pythonhosted.org
   - stooq.com
+  - finance.yahoo.com
+  - fc.yahoo.com
+  - query1.finance.yahoo.com
+  - query2.finance.yahoo.com
