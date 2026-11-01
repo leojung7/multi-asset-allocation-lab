@@ -6,3 +6,4 @@
 - Executed and verified: preregistered 16 primary and 4 composite robustness configurations, fixed protocol, stress periods, allowed hosts, and development-end enforcement.
 - Executed and verified: fast suite ran 3 tests with 0 failures; integrity audit passed; manifest SHA-256 was `bf8b80dddf029e68477826e86734c4948b820399a9d8b11305d3079817ae7789`.
 - Blocked at configured stop: G0/G1 approval is not recorded because engine tests A-E and accounting audit are Phase 1 requirements; `STOP_AFTER_PHASE` remains 0. No market data or later phase work was started.
+- Executed and verified: Phase 0 committed as `70dba191435743bba651bebe89bf77fa55f97bd9` and tagged `phase0-complete`.
