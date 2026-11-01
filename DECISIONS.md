@@ -39,3 +39,4 @@ Not approved: whipsaw event analysis, regime classification, future-research ite
 2026-10-31: Use GitHub's raw-content host, in addition to github.com, only to read permitted strategy source files and compute source hashes without cloning a repository.
 2026-10-31: Switched the primary provider to Yahoo Finance via yfinance auto_adjust after three unsuccessful Stooq checks, as pre-authorized in docs/AGENT_INSTRUCTIONS.md.
 2026-10-31: Use standard-library-only Phase 0 guards and audits; defer market-data and statistical dependencies until their phase requires them.
+2026-10-31: Applied owner-approved A3; moved reusable development-date enforcement and integrity-audit logic toward parameterized src/framework modules, with study-specific settings kept in config.

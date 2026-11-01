@@ -31,3 +31,15 @@ costs, thresholds, statistics, timing or flags)
   robust / generalizable, and a short complexity-vs-benefit table (inputs, parameters,
   rebalancing, turnover, data needs, gain over 12-month trend and 60/40).
 Not approved: whipsaw event analysis, regime classification, future-research items.
+
+A3 (reusability; Class I layout rule; changes no research parameter)
+- Keep study-specific code (W04/W06/W17 rules, the 9-ETF universe, the 16+4 grid, gate
+  thresholds) in src/studies/w04/ and config files. Reusable code (DEV_END enforcement,
+  registry, integrity audit, tests A-E, accounting harness, walk-forward, deflated Sharpe,
+  bootstrap, standard_metrics) goes in src/framework/ and must contain no W04-specific
+  constants or logic; it takes parameters from config.
+- At Phase 4 (or at the stop, if earlier), write docs/STUDY_TEMPLATE.md (max 60 lines):
+  what a new study must preregister (hypothesis, universe, comparators, grid, costs,
+  thresholds, statistics, holdout dates), and which framework modules it reuses.
+- No MUSE connection: MUSE ideas are never read by this repo. Any future hand-off is a
+  manual, owner-written preregistration.

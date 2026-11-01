@@ -1,0 +1,60 @@
+{
+  "date_policy": {
+    "development_end": "2020-12-31",
+    "date_field": "date"
+  },
+  "integrity": {
+    "manifest_path": "config/holdout_manifest.txt",
+    "manifest_sha256": "bf8b80dddf029e68477826e86734c4948b820399a9d8b11305d3079817ae7789",
+    "unlock_config_path": "config/holdout_unlock.yaml",
+    "unlock_flags": [
+      "HOLDOUT_UNLOCKED",
+      "FORWARD_SHADOW_ENABLED"
+    ],
+    "restricted_paths": [
+      "data/holdout",
+      "data/forward"
+    ],
+    "restricted_subdirectories": [
+      "holdout",
+      "forward"
+    ],
+    "data_roots": [
+      "data/raw",
+      "data/processed",
+      "data/snapshots"
+    ],
+    "date_fields": [
+      "date",
+      "session_date",
+      "datetime",
+      "timestamp"
+    ],
+    "provenance_manifest_path": "data/manifests/datasets.csv",
+    "provenance_fields": [
+      "path",
+      "sha256",
+      "provider",
+      "retrieved_at",
+      "instrument",
+      "requested_start",
+      "requested_end",
+      "actual_start",
+      "actual_end",
+      "granularity",
+      "price_field",
+      "adjustment_method",
+      "calendar",
+      "missing_data_treatment",
+      "validation_results"
+    ],
+    "allowed_hosts_path": "config/allowed_hosts.yaml",
+    "host_access_log_path": "logs/host_access.csv",
+    "experiments_root": "experiments",
+    "experiment_prefix": "EXP-",
+    "registry_path": "experiments/preregistration/trial_registry.csv",
+    "registry_id_field": "trial_id",
+    "experiment_metadata_file": "experiment.json",
+    "fast_test_result_path": "logs/fast-test-result.json"
+  }
+}

@@ -3,12 +3,10 @@ from __future__ import annotations
 from datetime import datetime
 import io
 import json
-from pathlib import Path
 import unittest
 
-from tests.integrity_audit import run_integrity_audit
+from tests.integrity_audit import ROOT, run_integrity_audit
 
-ROOT = Path(__file__).resolve().parents[1]
 LOGS = ROOT / "logs"
 RESULT_PATH = LOGS / "fast-test-result.json"
 
@@ -41,7 +39,12 @@ def main() -> int:
     }
     _write_result(summary)
 
-    audit_errors = run_integrity_audit()
+    config = json.loads((ROOT / "config/framework_policy.json").read_text(encoding="utf-8"))
+    policy = {
+        **config["integrity"],
+        **config["date_policy"],
+    }
+    audit_errors = run_integrity_audit(ROOT, policy)
     summary["audit_status"] = "passed" if not audit_errors else "failed"
     summary["audit_errors"] = audit_errors
     _write_result(summary)

@@ -1,5 +1,5 @@
 SETTINGS (owner-editable)
-STOP_AFTER_PHASE: 0
+STOP_AFTER_PHASE: 2
 Raising this number is the owner's written approval of all gates passed so far.
 PRIMARY_PROVIDER: Yahoo Finance via yfinance (auto_adjust). Stooq was unverified after 3
 Phase 0 checks; see docs/PROVIDER_ASSESSMENT.md. Add every host used to
