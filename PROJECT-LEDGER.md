@@ -90,3 +90,4 @@
 - Executed and verified: reviewed `src/framework/`; no W04/W06/W17-specific logic or constants were found. Documented reusable modules and purposes in `docs/FRAMEWORK_OVERVIEW.md`; no framework behavior changed.
 - Executed and verified: refreshed `docs/STUDY_TEMPLATE.md` with required preregistration fields, explicit no-MUSE/no-automatic-ALRM terms, and the requirement for a new owner-approved preregistration for every study.
 - Future studies must preserve the reusable framework and be independently preregistered and owner-approved. No research computations, holdout access, or W04 reruns were performed during closure.
+- Executed and verified: closure validation ran the fast suite (23 passed, 0 failed) and standalone integrity audit (passed, zero errors). GitHub readiness checks confirmed a clean worktree after validation logs are committed, existing tags intact, and no raw data tracked or staged.
