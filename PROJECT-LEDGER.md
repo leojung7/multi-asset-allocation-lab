@@ -67,3 +67,10 @@
 
 - Executed and verified: added reusable walk-forward, paired stationary-bootstrap, and Deflated Sharpe helpers plus the W04 Phase 3 runner and focused tests. Reused the frozen `dev_v3` dataset and Phase 2 baseline/correlation artifacts; no Phase 3 computation has run.
 - Executed and verified: `python -m py_compile` succeeded; fast suite ran 23 tests with 0 failures and the integrity audit passed. The frozen protocol, costs, gates, thresholds, trial registry, holdout controls, and dataset remain unchanged.
+- Executed and verified: committed the Phase 3 source and focused tests as `0b8370b433d094d5d2056584aa910ca9d0d0063b`; the worktree is ready for the single frozen-dataset Phase 3 run.
+
+## 2026-10-31 — Phase 3 execution correction
+
+- Correction: the exact source commit is `0b8370b758903a7e796b42985d8035020a13d8fb`; the prior entry recorded an incorrect hash.
+- Executed but rejected: initial Phase 3 output had six S-stream bootstrap comparisons because the descriptive SPY buy-and-hold control entered the preregistered five-comparator Holm family. The gate result and output package are invalid; retain no conclusions from them.
+- Remediation: limit S-stream inference to the five preregistered comparators while retaining SPY buy-and-hold in descriptive metrics. The frozen data and protocol are unchanged; rerun only after committing this correction.

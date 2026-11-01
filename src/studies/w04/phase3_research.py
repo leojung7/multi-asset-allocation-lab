@@ -1058,7 +1058,8 @@ def main() -> int:
             )
             standard_rows.append(row)
             wf_metric_rows.append(row)
-        for strategy, control in matched_controls[mode].items():
+        for strategy in PRIMARY_COMPARATORS:
+            control = matched_controls[mode][strategy]
             comparator_run = _slice_run(control, oos_dates)
             bootstrap = _bootstrap_comparison_rows(
                 f"S_{mode}",
