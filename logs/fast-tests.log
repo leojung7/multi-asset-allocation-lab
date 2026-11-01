@@ -12,10 +12,17 @@ test_c_future_referencing_feature_is_rejected (tests.test_engine.EngineVerificat
 test_d_properly_lagged_feature_passes_timestamp_check (tests.test_engine.EngineVerificationTests.test_d_properly_lagged_feature_passes_timestamp_check) ... ok
 test_e_engine_execution_lag_removes_peeking_edge (tests.test_engine.EngineVerificationTests.test_e_engine_execution_lag_removes_peeking_edge) ... ok
 test_decision_targets_are_written_back (tests.test_phase2_baselines.Phase2BaselineTests.test_decision_targets_are_written_back) ... ok
+test_equal_momentum_ties_use_alphabetical_symbol_order (tests.test_phase3_research.W04GridTests.test_equal_momentum_ties_use_alphabetical_symbol_order) ... ok
+test_relative_momentum_ranks_monthly_returns_and_retains_cash_slots (tests.test_phase3_research.W04GridTests.test_relative_momentum_ranks_monthly_returns_and_retains_cash_slots) ... ok
+test_unfilled_slots_remain_in_cash (tests.test_phase3_research.W04GridTests.test_unfilled_slots_remain_in_cash) ... ok
 test_metrics_reject_misaligned_series (tests.test_standard_metrics.StandardMetricsTests.test_metrics_reject_misaligned_series) ... ok
 test_metrics_use_aligned_returns_weights_turnover_and_costs (tests.test_standard_metrics.StandardMetricsTests.test_metrics_use_aligned_returns_weights_turnover_and_costs) ... ok
+test_deflated_sharpe_returns_probability (tests.test_walk_forward.BootstrapAndDeflatedSharpeTests.test_deflated_sharpe_returns_probability) ... ok
+test_stationary_bootstrap_is_reproducible_and_paired (tests.test_walk_forward.BootstrapAndDeflatedSharpeTests.test_stationary_bootstrap_is_reproducible_and_paired) ... ok
+test_candidate_selection_uses_training_only_and_stable_ties (tests.test_walk_forward.WalkForwardTests.test_candidate_selection_uses_training_only_and_stable_ties) ... ok
+test_folds_keep_embargo_and_test_windows_out_of_training (tests.test_walk_forward.WalkForwardTests.test_folds_keep_embargo_and_test_windows_out_of_training) ... ok
 
 ----------------------------------------------------------------------
-Ran 16 tests in 1.195s
+Ran 23 tests in 1.332s
 
 OK

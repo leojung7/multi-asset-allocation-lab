@@ -57,3 +57,13 @@
 - Executed and verified: wrote 10 standard-metrics rows, 10 optional sensitivity rows, the 10x10 return-correlation matrix, and 108,720 rolling 36-month correlation observations. The descriptive sensitivity excludes whole portfolio return sessions on three dates containing four Class D return pairs; this conservative deletion does not isolate asset-level attribution.
 - Executed and verified: fast suite ran 16 tests with 0 failures; integrity audit passed after outputs were generated. Manifest SHA-256 matched Appendix A; `config/allowed_hosts.yaml` is unchanged from G0; `dev_v3` contains 37,385 rows and zero observations after 2020-12-31.
 - Limitations carried forward: four EFA/EEM observations remain Class D; data are single-source and independent comparison remains a G2 precondition; universe is hindsight-selected, inception dates differ, and the optional ALRM export is absent. Stop at Phase 2.
+
+## 2026-10-31 — Owner authorization for Phase 3
+
+- Executed and verified: owner authorized Phase 3 and raised `STOP_AFTER_PHASE` from 2 to 3. No research parameter, preregistration, registry entry, cost, gate, statistic, or holdout control is changed.
+- Reuse check: Phase 2 frozen dataset, metrics, and correlation outputs exist and match their recorded hashes. No Phase 3 W04 grid, walk-forward, robustness, bootstrap, or cost-sensitivity output exists; those are not derivable from aggregate Phase 2 metrics, so compute them once from the frozen `dev_v3` dataset.
+
+## 2026-10-31 — Phase 3 implementation
+
+- Executed and verified: added reusable walk-forward, paired stationary-bootstrap, and Deflated Sharpe helpers plus the W04 Phase 3 runner and focused tests. Reused the frozen `dev_v3` dataset and Phase 2 baseline/correlation artifacts; no Phase 3 computation has run.
+- Executed and verified: `python -m py_compile` succeeded; fast suite ran 23 tests with 0 failures and the integrity audit passed. The frozen protocol, costs, gates, thresholds, trial registry, holdout controls, and dataset remain unchanged.

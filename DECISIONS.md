@@ -60,3 +60,5 @@ and proceed to Phase 2 with caveats.
 2026-10-31: Applied owner-approved A3; moved reusable development-date enforcement and integrity-audit logic toward parameterized src/framework modules, with study-specific settings kept in config.
 2026-10-31: Phase 1 data and portfolio calculations use pandas, NumPy, PyArrow, and yfinance; versions are constrained by major compatibility range in requirements.txt, while each run records installed versions for reproducibility.
 2026-10-31: Keep provider-delivered price files and derived Parquet datasets local and ignored by Git; commit only non-price provenance, validation summaries, and code to avoid redistributing market data.
+2026-10-31: Owner authorized Phase 3 and raised STOP_AFTER_PHASE to 3; preserve the frozen protocol, data, and trial registry, and stop after Phase 3.
+2026-10-31: Class I — Phase 3 uses parameterized framework folds, stationary bootstrap, and Deflated Sharpe helpers; the W04 runner retains the frozen 16+4 registry, adds the preregistered SPY buy-and-hold descriptive control, and reports cost sensitivities without changing gates or selection.
