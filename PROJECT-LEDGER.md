@@ -74,3 +74,11 @@
 - Correction: the exact source commit is `0b8370b758903a7e796b42985d8035020a13d8fb`; the prior entry recorded an incorrect hash.
 - Executed but rejected: initial Phase 3 output had six S-stream bootstrap comparisons because the descriptive SPY buy-and-hold control entered the preregistered five-comparator Holm family. The gate result and output package are invalid; retain no conclusions from them.
 - Remediation: limit S-stream inference to the five preregistered comparators while retaining SPY buy-and-hold in descriptive metrics. The frozen data and protocol are unchanged; rerun only after committing this correction.
+- Executed and verified: committed the inference correction as `4578450f8bcab4b3bc900c8edb2d48cff0992234` and removed only the rejected generated `results/phase3` package; no frozen inputs or prior-phase artifacts were changed.
+
+## 2026-10-31 — Phase 3 results
+
+- Executed and verified: completed the registered 16-primary/4-robustness W04 grid, rolling and anchored walk-forward, cost sensitivity, bootstrap, Deflated Sharpe, robustness, stress, D-1, standard-metrics, and candidate-selection outputs using frozen `dev_v3` (`2136781cc21c4329f6f8ede7aa5e0432596925df148ac67232bbd9616c1e6221`). Phase 2 metrics and correlation artifacts were reused; no holdout or post-DEV_END observations were used.
+- Executed and verified: output manifest hashes, frozen configuration hashes, expected row counts, five-comparator bootstrap families, and development date bounds all passed. The one `2021-01` walk-forward end is an exclusive period boundary; the last observed date is 2020-12-31. The 2022 stress row is marked outside development.
+- Executed and verified: fast suite ran 23 tests with 0 failures; integrity audit passed. The selected full-development configuration is `W04-N3-K3-M`, ranked first by net Sharpe. All 14 gate checks failed; recommendation is **stop**, not continue to Phase 4. Only 3/16 primary configurations beat equal weight; the candidate's Deflated Sharpe confidence is 69.6%.
+- Limitations: four EFA/EEM observations remain documented Class D; the data are single-source, independent comparison remains a G2 precondition, the universe is hindsight-selected, ETF inception dates differ, and the optional ALRM export is absent.

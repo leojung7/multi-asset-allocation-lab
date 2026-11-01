@@ -1,0 +1,47 @@
+{
+  "anchored_walk_forward_selected": {
+    "1": "W04-N3-K3-M",
+    "2": "W04-N3-K3-M",
+    "3": "W04-N3-K3-M",
+    "4": "W04-N3-K3-Q",
+    "5": "W04-N3-K3-Q",
+    "6": "W04-N3-K3-Q",
+    "7": "W04-N3-K3-M",
+    "8": "W04-N3-K3-M"
+  },
+  "candidate_calendar": "monthly",
+  "candidate_strategy": "W04",
+  "candidate_trial_id": "W04-N3-K3-M",
+  "class_d_limitation": "Four EFA/EEM observations were not independently corroborated and remain documented as Class D.",
+  "dataset_sha256": "2136781cc21c4329f6f8ede7aa5e0432596925df148ac67232bbd9616c1e6221",
+  "ranked_primary_trial_ids": [
+    "W04-N3-K3-M",
+    "W04-N3-K2-M",
+    "W04-N6-K3-M",
+    "W04-N6-K2-M",
+    "W04-N3-K3-Q",
+    "W04-N3-K2-Q",
+    "W04-N12-K3-M",
+    "W04-N9-K3-M",
+    "W04-N12-K2-M",
+    "W04-N9-K2-M",
+    "W04-N9-K3-Q",
+    "W04-N6-K2-Q",
+    "W04-N9-K2-Q",
+    "W04-N6-K3-Q",
+    "W04-N12-K3-Q",
+    "W04-N12-K2-Q"
+  ],
+  "recommendation": "stop",
+  "rolling_walk_forward_selected": {
+    "1": "W04-N3-K3-M",
+    "2": "W04-N3-K3-M",
+    "3": "W04-N3-K3-Q",
+    "4": "W04-N3-K3-Q",
+    "5": "W04-N6-K2-Q",
+    "6": "W04-N6-K2-Q",
+    "7": "W04-N6-K2-Q",
+    "8": "W04-N6-K3-M"
+  },
+  "source_commit_before_phase3": "4578450f8bcab4b3bc900c8edb2d48cff0992234"
+}

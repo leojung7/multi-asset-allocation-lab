@@ -1,0 +1,2 @@
+test,dropped_calendar_year,candidate_observations,candidate_annualized_net_return,equal_weight_annualized_net_return,net_difference,positive_vs_equal_weight
+drop_candidate_best_calendar_year,2020,2918,0.07050022091216013,0.058981321142328236,0.011518899769831892,True

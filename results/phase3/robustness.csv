@@ -1,0 +1,10 @@
+test,excluded_instrument,candidate_trial_id,calendar,candidate_annualized_net_return,equal_weight_annualized_net_return,net_difference,positive_vs_equal_weight
+leave_one_instrument_out,SPY,W04-N3-K3-M,monthly,0.09072414437299403,0.06380024321240052,0.02692390116059351,True
+leave_one_instrument_out,QQQ,W04-N3-K3-M,monthly,0.06750282635660332,0.05587061979650443,0.01163220656009889,True
+leave_one_instrument_out,IWM,W04-N3-K3-M,monthly,0.08644060991236757,0.06355071275541291,0.022889897156954664,True
+leave_one_instrument_out,EFA,W04-N3-K3-M,monthly,0.08685623374289841,0.07312410507264544,0.013732128670252974,True
+leave_one_instrument_out,EEM,W04-N3-K3-M,monthly,0.09449702504902024,0.07275097186577217,0.02174605318324807,True
+leave_one_instrument_out,TLT,W04-N3-K3-M,monthly,0.08530833892211143,0.06424170980054167,0.021066629121569758,True
+leave_one_instrument_out,IEF,W04-N3-K3-M,monthly,0.0825191398423013,0.06931380204800197,0.013205337794299332,True
+leave_one_instrument_out,GLD,W04-N3-K3-M,monthly,0.09285213604455933,0.06773124842594158,0.02512088761861775,True
+leave_one_instrument_out,DBC,W04-N3-K3-M,monthly,0.10214935613224041,0.08663716162352308,0.015512194508717325,True
