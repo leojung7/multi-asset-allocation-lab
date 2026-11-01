@@ -15,3 +15,5 @@ date,host,purpose,method,requests_count,market_data_returned,result
 2026-11-01,query2.finance.yahoo.com,development daily price download,GET,2,true,responses=2
 2026-11-01,query1.finance.yahoo.com,W06 defect check; adjusted and unadjusted SPY close,GET,1,true,responses=1
 2026-11-01,query2.finance.yahoo.com,W06 defect check; adjusted and unadjusted SPY close,GET,1,true,responses=1
+2026-11-01,query1.finance.yahoo.com,Phase 1 data-quality investigation; bounded unadjusted and adjusted history,GET,1,true,responses=1
+2026-11-01,query2.finance.yahoo.com,Phase 1 data-quality investigation; bounded unadjusted and adjusted history,GET,3,true,responses=3

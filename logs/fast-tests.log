@@ -2,6 +2,7 @@ test_three_asset_hand_check_matches_engine (tests.test_accounting.AccountingTest
 test_float_rounding_within_machine_precision_is_not_invalid_ohlc (tests.test_data_validation.DataValidationTests.test_float_rounding_within_machine_precision_is_not_invalid_ohlc) ... ok
 test_invalid_ohlc_is_flagged (tests.test_data_validation.DataValidationTests.test_invalid_ohlc_is_flagged) ... ok
 test_quality_flags_are_reported_without_mutating_rows (tests.test_data_validation.DataValidationTests.test_quality_flags_are_reported_without_mutating_rows) ... ok
+test_stale_price_v2_flags_only_long_streaks_or_zero_volume (tests.test_data_validation.DataValidationTests.test_stale_price_v2_flags_only_long_streaks_or_zero_volume) ... ok
 test_future_request_is_rejected_before_provider_call (tests.test_dev_end.DevelopmentDatePolicyTests.test_future_request_is_rejected_before_provider_call) ... ok
 test_future_rows_are_filtered_before_persistence_and_logging (tests.test_dev_end.DevelopmentDatePolicyTests.test_future_rows_are_filtered_before_persistence_and_logging) ... ok
 test_provider_rows_outside_requested_development_range_fail_closed (tests.test_dev_end.DevelopmentDatePolicyTests.test_provider_rows_outside_requested_development_range_fail_closed) ... ok
@@ -12,6 +13,6 @@ test_d_properly_lagged_feature_passes_timestamp_check (tests.test_engine.EngineV
 test_e_engine_execution_lag_removes_peeking_edge (tests.test_engine.EngineVerificationTests.test_e_engine_execution_lag_removes_peeking_edge) ... ok
 
 ----------------------------------------------------------------------
-Ran 12 tests in 1.131s
+Ran 13 tests in 1.148s
 
 OK

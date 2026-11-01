@@ -79,3 +79,47 @@ def validate_ohlc(
         )
 
     return flags
+
+
+def detect_stale_prices(
+    close: pd.Series,
+    volume: pd.Series,
+    minimum_unchanged_streak: int,
+) -> list[dict[str, str]]:
+    if not close.index.equals(volume.index):
+        raise ValueError("close and volume dates must match")
+    if not close.index.is_monotonic_increasing or close.index.has_duplicates:
+        raise ValueError("stale-price dates must be unique and increasing")
+    if (
+        not isinstance(minimum_unchanged_streak, int)
+        or minimum_unchanged_streak < 1
+    ):
+        raise ValueError("minimum unchanged streak must be a positive integer")
+
+    prices = pd.to_numeric(close, errors="raise").astype(float)
+    volumes = pd.to_numeric(volume, errors="raise").astype(float)
+    if not np.isfinite(prices.to_numpy()).all() or (prices <= 0).any():
+        raise ValueError("stale-price closes must be finite and positive")
+    if not np.isfinite(volumes.to_numpy()).all() or (volumes < 0).any():
+        raise ValueError("stale-price volumes must be finite and nonnegative")
+
+    unchanged = prices.eq(prices.shift()) & prices.notna()
+    run_lengths = unchanged.groupby((~unchanged).cumsum()).transform("sum")
+    stale_streak = unchanged & run_lengths.ge(minimum_unchanged_streak)
+    no_volume = unchanged & volumes.eq(0)
+    flags: list[dict[str, str]] = []
+    for timestamp in close.index[stale_streak]:
+        flags.append(
+            {
+                "date": timestamp.date().isoformat(),
+                "reason": "unchanged_close_streak",
+            }
+        )
+    for timestamp in close.index[no_volume]:
+        flags.append(
+            {
+                "date": timestamp.date().isoformat(),
+                "reason": "unchanged_close_zero_volume",
+            }
+        )
+    return flags

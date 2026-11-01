@@ -4,6 +4,7 @@ data/processed/*
 !data/processed/.gitkeep
 data/snapshots/*
 !data/snapshots/.gitkeep
+reports/interim/data_quality_private_evidence.csv
 __pycache__/
 venv/
 logs/*.tmp

@@ -27,17 +27,19 @@ for Stooq. It is not used as a fallback or secondary source.
   dataset is accepted.
 - Licensing note: the yfinance project says it is an unaffiliated open-source tool, directs
   users to Yahoo's terms for rights to downloaded data, and states Yahoo Finance API use is
-  intended for personal use only. No redistribution or commercial-use rights are assumed;
-  review applicable Yahoo terms before data use.
+  intended for personal use only. On 2026-10-31 the owner approved private, non-commercial
+  research. Raw Yahoo data must never be committed, redistributed, included in a shared
+  repository, or published. The owner decision resolves the study's permitted-use gate only
+  within those limits; all other applicable Yahoo terms still apply.
 - Cost: no paid service or entitlement is authorized. Free access is not a grant of data
   redistribution rights.
-- Coverage, first-valid dates, and provider rate limits were not tested because no price
-  request was made. Stooq's terms and adjustment documentation were inaccessible during its
-  browser-verification challenge.
+- Stooq's terms and adjustment documentation were inaccessible during its browser-verification
+  challenge; it is not an available independent comparison source.
 - Hosts approved for later provider use are listed in `config/allowed_hosts.yaml`. Yahoo
   hosts were not contacted during this assessment.
-- This provider choice is single-source. The adjustment method is mechanically confirmed
-  from yfinance source, but market-data behavior remains unverified until Phase 1.
+- This provider choice is single-source. Phase 1 verified the data pipeline and adjustment
+  behavior against Yahoo's unadjusted and adjusted fields; no independent provider comparison
+  was made.
 
-No third provider is approved. Any unresolved access, adjustment, licensing, or coverage issue
-must be recorded as a blocker rather than worked around.
+No third provider is approved. Any unresolved access, adjustment, or coverage issue must be
+recorded as a blocker rather than worked around.

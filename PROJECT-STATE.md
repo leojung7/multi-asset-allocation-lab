@@ -1,6 +1,6 @@
-Phase: 1 stopped at G1; G1 pre-approval not met; STOP_AFTER_PHASE: 2
-Last task: Complete Phase 1 engine, accounting, W06, data-quality, and measurement-design checks.
-Next task: Resolve the Class V data-quality flags and Yahoo data-use terms before Phase 2 performance baselines; do not repeat Phase 0.
-Open blockers: 1,702 v3 flags remain pending, including 1,459 BIL unchanged closes (18-session maximum run) and four >15% EFA/EEM moves; Yahoo data-use terms remain unreviewed. Optional ALRM V3 export is absent.
-Last commit: 6c8a26735e893d31f4b1f01d23b3d52c979bef76 (Phase 1 feasibility implementation)
-Test status: Executed and verified; 12 passed, 0 failed; integrity audit passed. Tests A-E and the 10-asset real-basket accounting comparison passed within 1e-6.
+Phase: 1 stopped; G1 pre-approval not met; STOP_AFTER_PHASE: 2
+Last task: Investigate and disposition all dev_v3 Phase 1 data-quality flags.
+Next task: Await owner acceptance of the recommendation; do not start Phase 2 baselines before acceptance.
+Open blockers: Four Class D EFA/EEM moves above 15% lack independent corroboration and have no return-pair remediation. Yahoo data use is approved for private, non-commercial research only with no raw-data sharing. Optional ALRM V3 export is absent.
+Last commit: Phase 1 data-quality investigation changes pending commit.
+Test status: Executed and verified; 13 passed, 0 failed; integrity audit passed. Class D prevents G1 approval and Phase 2 baseline work.

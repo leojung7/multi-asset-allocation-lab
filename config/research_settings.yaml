@@ -7,6 +7,10 @@ nyse_calendar: XNYS
 maximum_daily_move_flag: 0.15
 dataset_version: dev_v3
 accounting_tolerance: 0.000001
+stale_price_rule:
+  version: v2
+  minimum_unchanged_streak: 10
+  flag_unchanged_close_with_zero_volume: true
 base_cost_bps_per_side: 5
 sensitivity_cost_bps_per_side: [2, 5, 10, 20]
 decision_execution: next_session_close

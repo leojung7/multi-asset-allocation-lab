@@ -43,6 +43,13 @@ unchanged.
 Class I — selected the transparent local engine and independent accounting harness; engine
 tests A-E and the real-basket comparison passed without invoking the QuantJourney engine/API.
 
+Class I — added configurable stale-price rule v2: flag unchanged closes in runs of at least
+10 sessions or unchanged closes with zero volume; retain v1 flags and outputs unchanged.
+
+Class V — owner approved Yahoo Finance data for private, non-commercial research only; raw data
+must never be committed, redistributed, shared in a repository, or published. Applicable Yahoo
+terms remain in force; this resolves the prior licensing blocker within those restrictions.
+
 2026-10-31: Use GitHub's raw-content host, in addition to github.com, only to read permitted strategy source files and compute source hashes without cloning a repository.
 2026-10-31: Switched the primary provider to Yahoo Finance via yfinance auto_adjust after three unsuccessful Stooq checks, as pre-authorized in docs/AGENT_INSTRUCTIONS.md.
 2026-10-31: Use standard-library-only Phase 0 guards and audits; defer market-data and statistical dependencies until their phase requires them.

@@ -2,7 +2,7 @@ import unittest
 
 import pandas as pd
 
-from src.framework.data_validation import validate_ohlc
+from src.framework.data_validation import detect_stale_prices, validate_ohlc
 
 
 class DataValidationTests(unittest.TestCase):
@@ -65,6 +65,24 @@ class DataValidationTests(unittest.TestCase):
         )
 
         self.assertNotIn("invalid_ohlc", {flag["reason"] for flag in flags})
+
+    def test_stale_price_v2_flags_only_long_streaks_or_zero_volume(self) -> None:
+        index = pd.date_range("2020-01-01", periods=7, freq="D")
+        close = pd.Series([10.0, 10.0, 10.0, 10.0, 10.0, 10.1, 10.1], index=index)
+        volume = pd.Series([100.0, 100.0, 100.0, 100.0, 100.0, 100.0, 0.0], index=index)
+
+        flags = detect_stale_prices(close, volume, minimum_unchanged_streak=4)
+
+        self.assertEqual(
+            flags,
+            [
+                {"date": "2020-01-02", "reason": "unchanged_close_streak"},
+                {"date": "2020-01-03", "reason": "unchanged_close_streak"},
+                {"date": "2020-01-04", "reason": "unchanged_close_streak"},
+                {"date": "2020-01-05", "reason": "unchanged_close_streak"},
+                {"date": "2020-01-07", "reason": "unchanged_close_zero_volume"},
+            ],
+        )
 
 
 if __name__ == "__main__":
