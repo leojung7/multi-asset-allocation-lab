@@ -27,10 +27,15 @@ owner-approved preregistration.
 
 - Framework modules to reuse: DEV_END/date policy, registry, integrity audit,
   accounting validation, walk-forward, bootstrap, Deflated Sharpe, standard
-  metrics, leakage protections, dataset hashing, and other applicable helpers.
+  metrics, leakage protections, dataset hashing, and optional
+  `exposure_benchmark` for timing versus average exposure.
 - Record study-specific modules and configuration separately; do not put study
   constants or strategy logic in `src/framework/`.
 - No MUSE integration: MUSE ideas are never read by this repository.
 - No automatic ALRM integration; any hand-off must be manual and owner-written.
 - A new owner-approved preregistration is required for every study.
+- Complete `templates/study_config.yaml` and use
+  `python scripts/validate_study.py path/to/study_config.yaml` to generate
+  validation reports. Supplemental exposure benchmarking is not a mandatory
+  development gate.
 - Define permitted reports, reproducibility artifacts, and stop conditions:

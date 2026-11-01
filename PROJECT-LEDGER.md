@@ -91,3 +91,11 @@
 - Executed and verified: refreshed `docs/STUDY_TEMPLATE.md` with required preregistration fields, explicit no-MUSE/no-automatic-ALRM terms, and the requirement for a new owner-approved preregistration for every study.
 - Future studies must preserve the reusable framework and be independently preregistered and owner-approved. No research computations, holdout access, or W04 reruns were performed during closure.
 - Executed and verified: closure validation ran the fast suite (23 passed, 0 failed) and standalone integrity audit (passed, zero errors). GitHub readiness checks confirmed a clean worktree after validation logs are committed, existing tags intact, and no raw data tracked or staged.
+
+## 2026-11-01 — Framework maturity enhancement
+
+- Implemented reusable exposure-matched benchmark validation with single- and multi-asset inputs, paired stationary bootstrap intervals, reproducible seeds, annualized return/Sharpe differences, and annual Jensen alpha. No OPTION_AC_V1 implementation was present in this repository; reused the existing stationary-bootstrap helper and the owner-specified benchmark definition.
+- Added a configuration-driven one-command validation runner, immutable per-study report archive, config template, archival policy, benchmark documentation, framework overview, and changelog.
+- Recommendation: automatically execute integrity, accounting, leakage, bootstrap, walk-forward schedule, exposure benchmark, and DSR checks. Exposure matching is supplemental; DSR becomes a decision gate only when its threshold is preregistered. PASS is eligible for future consideration; FAIL is archived, never deleted.
+- No historical study, W04, MUSE, or ALRM execution; no research or holdout data were accessed.
+- Executed and verified: 28 fast tests passed with 0 failures; standalone integrity audit passed with zero errors. Runner report generation was tested using temporary synthetic data only.

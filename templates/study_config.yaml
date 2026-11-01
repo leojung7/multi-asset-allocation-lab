@@ -1,0 +1,70 @@
+study_name: replace-with-unique-study-name
+hypothesis: "State a falsifiable hypothesis before any validation run."
+assets:
+  - ASSET_A
+benchmark_assets:
+  - ASSET_A
+
+data_settings:
+  development_end: "YYYY-MM-DD"
+  periods_per_year: 252
+  validation_data:
+    path: "path/to/returns.csv"
+    date_column: date
+    asset_return_columns:
+      ASSET_A: asset_a_return
+    position_columns:
+      ASSET_A: asset_a_position
+    strategy_net_return_column: strategy_net_return
+    risk_free_return_column: risk_free_return
+cost_assumptions:
+  base_cost_bps_per_side: 5.0
+
+accounting_validation:
+  prices_path: "path/to/prices.csv"
+  weights_path: "path/to/decision_weights.csv"
+  date_column: date
+  initial_weights:
+    ASSET_A: 0.0
+    CASH: 1.0
+  tolerance: 0.000001
+
+leakage_validation:
+  path: "path/to/features.csv"
+  decision_date_column: decision_date
+  feature_timestamp_columns:
+    - feature_timestamp
+
+walk_forward_settings:
+  mode: rolling
+  initial_train_months: 60
+  test_months: 12
+  step_months: 12
+  embargo_months: 1
+
+bootstrap_settings:
+  replicates: 10000
+  mean_block_length: 3
+  seed: 20261101
+  confidence_level: 0.95
+  periods_per_year: 252
+
+dsr_settings:
+  trial_count: 21
+  minimum_confidence: 0.95
+  periods_per_year: 252
+
+holdout_dates:
+  start: "YYYY-MM-DD"
+  end: "YYYY-MM-DD"
+
+required_validations:
+  - integrity
+  - accounting
+  - leakage
+  - walk_forward
+  - bootstrap
+  - dsr
+
+# Exposure benchmark always runs when input data are valid, but remains supplemental.
+# Configure only paths to permitted data; the runner never requests or downloads data.
